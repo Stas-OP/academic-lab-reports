@@ -1,0 +1,4 @@
+interface:
+  display_name: "Учебные работы ТУСУРа"
+  short_description: "Выполнение учебных работ и отчёты в Report Helper"
+  default_prompt: "Используй $academic-lab-reports, чтобы выполнить работу по приложенной методичке и оформить отчёт в Report Helper."
